@@ -29,17 +29,24 @@
 
 <p align="center">
   <a href="https://eu-ai-act-research-desk.vercel.app/"><img src="assets/project-eu-ai-act.svg" width="49%" alt="EU AI Act Research Desk: legal answers with verified citations, retrieval gates, and evidence fallback."></a>
-  <a href="https://github.com/zinaelnahel/ai-qa-evaluation"><img src="assets/project-ai-evaluation.svg" width="49%" alt="AI QA Evaluation: an offline policy assistant benchmark with 50 labeled cases."></a>
+  <a href="https://the-rehearsal-lab.vercel.app/"><img src="assets/project-rehearsal.svg" width="49%" alt="The Rehearsal: multilingual AI conversation practice with an agent, voice, cited sources and 417 gating checks."></a>
+  <a href="https://ct-ai-study-desk.vercel.app/"><img src="assets/project-ct-ai-quest.svg" width="49%" alt="CT-AI Quest: free ISTQB CT-AI study app with 43 lessons, 250 questions and cited syllabus search."></a>
   <a href="https://ai-powered-career-coach-dojo.vercel.app/"><img src="assets/project-career-dojo.svg" width="49%" alt="Career Dojo: mock interviews, CV evidence reviews, and saved practice."></a>
-  <a href="https://ironstore-assistant-sigma.vercel.app/"><img src="assets/project-ironstore.svg" width="49%" alt="IronStore AI Assistant: document search over 83 synthetic PDFs with filters and citations."></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/zinaelnahel/eu-ai-act-research-desk">EU AI Act source and evaluation</a> ·
-  <a href="https://github.com/zinaelnahel/ai-qa-evaluation">AI QA code and reports</a> ·
-  <a href="https://github.com/zinaelnahel/ai_powered_career_coach">Career Dojo source</a> ·
-  <a href="https://github.com/zinaelnahel/project-brief-enterprise-ai-assistant">IronStore source</a>
+  <a href="https://github.com/zinaelnahel/the-rehearsal">The Rehearsal source and evals</a> ·
+  <a href="https://github.com/zinaelnahel/ct-ai-study-desk">CT-AI Quest source</a> ·
+  <a href="https://github.com/zinaelnahel/ai_powered_career_coach">Career Dojo source</a>
 </p>
+
+**More AI projects**
+
+- **Automated Customer Reviews:** fine-tuned DistilBERT sentiment model, semantic clustering, and Qwen, Llama and BART compared for review summaries. [Demo](https://review-insights-gamma.vercel.app/) · [Code](https://github.com/zinaelnahel/NLP-automated-customer-reviews)
+- **SafarAI:** tool-using travel agent with web research, weather, currency, cost tracking and a model comparison. [Demo](https://ai-travel-advisor-mu.vercel.app/) · [Code](https://github.com/zinaelnahel/ai_travel_advisor)
+- **IronStore AI Assistant:** Ironhack project, document search over 83 synthetic PDFs with filters and citations. [Demo](https://ironstore-assistant-sigma.vercel.app/) · [Code](https://github.com/zinaelnahel/project-brief-enterprise-ai-assistant)
+- **AI QA Evaluation:** offline benchmark for a policy assistant with a CI quality gate. [Code and reports](https://github.com/zinaelnahel/ai-qa-evaluation)
 
 ### How I test AI
 
@@ -64,14 +71,5 @@ Before software, I worked in peacebuilding and studied public policy, pharmacy, 
 **Education:** AI Engineering (Ironhack, 2026) · Full-stack web development · Master in Public Policy and Good Governance  
 **Languages:** Arabic · German · English · Spanish · French · Italian
 
-<details>
-  <summary><b>More projects</b></summary>
-  <br>
-
-  - **SafarAI:** AI travel planning with itinerary, weather, and currency tools. [Demo](https://ai-travel-advisor-mu.vercel.app/) · [Code](https://github.com/zinaelnahel/ai_travel_advisor)
-  - **Automated Customer Reviews:** NLP sentiment analysis, semantic clustering, and evidence-based article drafts. [Demo](https://review-insights-gamma.vercel.app/) · [Code](https://github.com/zinaelnahel/NLP-automated-customer-reviews)
-  - **PokeFight:** team-built turn-based game with rankings. [Demo](https://pokefight-three.vercel.app/) · [Code](https://github.com/zinaelnahel/pokefight_front_end)
-  - **The Rocket Coder:** full-stack React, Node.js, and MongoDB application. [Demo](https://rocketcoder.netlify.app/) · [Code](https://github.com/zinaelnahel/the_rocket_coder_frontend)
-</details>
 
 <p align="center"><sub>More about my work and background on <a href="https://portfoliozinaelnahel.vercel.app/">my portfolio</a>.</sub></p>
