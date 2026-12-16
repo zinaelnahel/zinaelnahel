@@ -9,7 +9,7 @@
   <a href="https://portfoliozinaelnahel.vercel.app/zina-el-nahel-resume.pdf"><img src="assets/badge-cv.svg" height="52" alt="CV"></a>
 </p>
 
-<p align="center"><b>Spain-based · Open to Spain-based and EU-remote roles</b></p>
+<p align="center"><b>Berlin, Germany · Open to roles in Spain and remote roles across the EU</b></p>
 
 <!-- contributions:start -->
 <p align="center"><img src="assets/contribution-stats.svg?v=20261215" width="100%" alt="GitHub contribution statistics, refreshed automatically."></p>
@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="https://eu-ai-act-research-desk.vercel.app/"><img src="assets/project-eu-ai-act.svg" width="49%" alt="EU AI Act Research Desk: legal answers with verified citations, retrieval gates, and evidence fallback."></a>
-  <a href="https://github.com/zinaelnahel/ai-qa-evaluation"><img src="assets/project-ai-evaluation.svg" width="49%" alt="AI QA Evaluation: an offline policy assistant benchmark with 43 labeled cases."></a>
+  <a href="https://github.com/zinaelnahel/ai-qa-evaluation"><img src="assets/project-ai-evaluation.svg" width="49%" alt="AI QA Evaluation: an offline policy assistant benchmark with 50 labeled cases."></a>
   <a href="https://ai-powered-career-coach-dojo.vercel.app/"><img src="assets/project-career-dojo.svg" width="49%" alt="Career Dojo: mock interviews, CV evidence reviews, and saved practice."></a>
   <a href="https://ironstore-assistant-sigma.vercel.app/"><img src="assets/project-ironstore.svg" width="49%" alt="IronStore AI Assistant: document search over 83 synthetic PDFs with filters and citations."></a>
 </p>
