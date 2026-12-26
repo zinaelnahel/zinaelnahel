@@ -12,14 +12,14 @@
 <p align="center"><b>Berlin, Germany · Open to roles in Spain and remote roles across the EU</b></p>
 
 <!-- contributions:start -->
-<p align="center"><img src="assets/contribution-stats.svg?v=20261225" width="100%" alt="GitHub contribution statistics, refreshed automatically."></p>
+<p align="center"><img src="assets/contribution-stats.svg?v=20261226" width="100%" alt="GitHub contribution statistics, refreshed automatically."></p>
 
-<p align="center"><img src="assets/contributions-30d.svg?v=20261225" width="100%" alt="Daily GitHub contributions over the last 30 days."></p>
+<p align="center"><img src="assets/contributions-30d.svg?v=20261226" width="100%" alt="Daily GitHub contributions over the last 30 days."></p>
 
-<p align="center"><img src="assets/contribution-calendar.svg?v=20261225" width="100%" alt="Daily GitHub contribution counts for the last 12 months."></p>
+<p align="center"><img src="assets/contribution-calendar.svg?v=20261226" width="100%" alt="Daily GitHub contribution counts for the last 12 months."></p>
 
 <details>
-  <summary><b>2026: 428 contributions so far</b></summary>
+  <summary><b>2026: 429 contributions so far</b></summary>
   <br>
   This contribution dashboard refreshes daily and after profile repository pushes.
 </details>
